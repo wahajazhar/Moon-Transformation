@@ -1,0 +1,54 @@
+
+body{
+    margin:0;
+    height:100vh;
+    overflow:hidden;
+    animation: skyChange 10s linear forwards;
+}
+
+
+@keyframes skyChange{
+    0%{
+        background: #000000;
+    }
+    50%{
+        background: #1a1a40;
+    }
+    100%{
+        background: #559cd6;
+    }
+}
+
+.Earth {
+    position:absolute;
+    bottom:50px;
+    right:50px;
+    width:100px;
+    height:100px;
+    background:#f4f4f4;
+    border-radius:50%;
+    box-shadow:-20px 0 0 0 #000000;
+    
+    animation: Transform 10s linear forwards;
+}
+
+@keyframes Transform{
+    0%{
+        bottom:50px;
+        right:50px;
+        background:#f4f4f4;
+        box-shadow:-20px 0 0 0 #000000;
+    }
+    
+    50%{
+        background:#ffcc33;
+        box-shadow:0 0 30px 10px rgba(255,204,51,0.6);
+    }
+    
+    100%{
+        bottom:80%;
+        right:80%;
+        background:#FFD700;
+        box-shadow:0 0 60px 20px rgba(255,215,0,0.8);
+    }
+}
